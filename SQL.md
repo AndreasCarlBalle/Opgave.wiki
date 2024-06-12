@@ -11,3 +11,4 @@ CREATE TABLE Persons (
     PRIMARY KEY (ID)
 );
 ```
+Det bruges til at identificere ting i databasen.
