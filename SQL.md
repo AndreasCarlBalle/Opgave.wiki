@@ -12,3 +12,5 @@ CREATE TABLE Persons (
 );
 ```
 Det bruges til at identificere ting i databasen.
+
+Et foreign key bruges til at stoppe handlinger som ville ødelægger connections mellem links i et table.
