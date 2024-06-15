@@ -1,6 +1,8 @@
 # Primary Key og Foreign Key
 
-Et primary key er en unik identifier i en database som fx CPR-nummer, telefon-nummer osv
+## Primary Key
+
+PRIMARY KEY identificere alle records i en tabel. PRIMARY KEY skal have UNIQUE values og kan ikke have NULL values. En tabel kan kun have en PRIMARY KEY fordi det er unikt, og PRIMARY KEY can godt have flere fields eller columns.
 
 ```sql
 CREATE TABLE Persons (
@@ -13,4 +15,16 @@ CREATE TABLE Persons (
 ```
 Det bruges til at identificere ting i databasen.
 
-Et foreign key bruges til at stoppe handlinger som ville ødelægger connections mellem links i et table.
+## Foreign Key
+
+Et FOREIGN KEY bruges til at stoppe h andlinger som kan ødelægge links mellem tabeller. FOREIGN KEY er et field (eller collection af fields) i en tabel som refererer til PRIMARY KEY. Tabellen med FOREIGN KEY bliver kaldt "child table" og den tabel med PRIMARY KEY kaldes "parent table"
+```sql
+CREATE TABLE Orders (
+    OrderID int NOT NULL,
+    OrderNumber int NOT NULL,
+    PersonID int,
+    PRIMARY KEY (OrderID),
+    FOREIGN KEY (PersonID) REFERENCES Persons(PersonID)
+);
+```
+#
