@@ -43,6 +43,7 @@ class Car
   }
 }
 ```
+En constuctor er en speciel metode som bruges til at initialisere objekter. Det gode ved en constructor er at når et objekt bliver lavet bliver den automatisk kaldt. 
 ## Access Modifiers
 ```
 private | The code is only accessible within the same class
