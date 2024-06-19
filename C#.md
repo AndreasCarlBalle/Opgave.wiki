@@ -21,6 +21,8 @@ static void Main(string[] args)
 }
 
 ```
+En method er et stykke kode som kun kører når det bliver kaldt. Det bliver kaldt ved at skrive navnet på metoden og så (); Methods kan man bruge flere gange
+Main er en method. Methods bruges til at definere kode en gang istedet for flere.
 ## Constructors
 ```c#
 // Create a Car class
