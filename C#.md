@@ -10,14 +10,14 @@ public class Car
 I C# fungerer en class ligesom et blueprint eller template til objects, og det er en fundamental rolle i at at definere strukturen og opførslen af objekterne som man laver med den.
 ## Methods
 ```c#
-static void MyMethod() 
+static void Car() 
 {
-  Console.WriteLine("I just got executed!");
+  Console.WriteLine("I'm a red car!");
 }
 
 static void Main(string[] args)
 {
-  MyMethod();
+  Car();
 }
 
 ```
